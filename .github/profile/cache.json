@@ -73,7 +73,7 @@
       "Download-AI-Chat-PDF": {
         "archived": false,
         "description": "Userscript: save or print the ENTIRE ChatGPT / Gemini / Claude / Grok chat as a PDF — loads lazy & virtualized history, keeps the on-page look, makes ⌘P / Ctrl+P print the whole conversation.",
-        "downloads": 12,
+        "downloads": 14,
         "forks": 0,
         "homepage": "",
         "language": "JavaScript",
@@ -143,7 +143,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-11-27T05:23:20Z",
+        "pushed": "2026-11-28T05:22:13Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -177,7 +177,7 @@
       "TopPresenter": {
         "archived": false,
         "description": "Professional Bible & worship presentation app for macOS — SwiftUI + SwiftData",
-        "downloads": 348,
+        "downloads": 349,
         "forks": 0,
         "homepage": "",
         "language": "Swift",
@@ -273,7 +273,7 @@
         "homepage": "",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-11-28T04:31:48Z",
+        "pushed": "2026-11-29T00:48:52Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/christian-mission-platform",
         "version": ""
@@ -334,7 +334,7 @@
         "archived": false,
         "description": "Always-on Spotify Connect observers for the RobyRew profile's record player, served as GET /api/now",
         "downloads": 0,
-        "forks": 0,
+        "forks": 1,
         "homepage": "https://now.spotify.robyrew.com",
         "language": "Python",
         "language_color": "#3572A5",
@@ -455,7 +455,7 @@
         "homepage": "https://robyrew.github.io/spotify-versions-history/",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-11-28T04:33:38Z",
+        "pushed": "2026-11-29T00:45:13Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/spotify-versions-history",
         "version": ""
@@ -519,24 +519,24 @@
     }
   },
   "now": {
-    "account": 1,
-    "artist": "GaVriel",
-    "artist_url": "https://open.spotify.com/artist/1yzYNUGhfMTntAsh9hjuP2",
-    "context": "",
-    "context_kind": "",
-    "context_url": "https://open.spotify.com/track/32dpGB3AzAE1DsS0lsazgU",
-    "cover": "https://i.scdn.co/image/ab67616d00001e021fb266b0df99790c99fcf164",
+    "account": 2,
+    "artist": "supwel",
+    "artist_url": "",
+    "context": "Let It Roll",
+    "context_kind": "Album",
+    "context_url": "https://open.spotify.com/album/71SpDbR4Wt6x5JqlAbJJ19",
+    "cover": "https://i.scdn.co/image/ab67616d00001e027d46d6a9922901c373617415",
     "device": "",
     "device_type": "",
     "paused": false,
     "platform": "Spotify",
-    "play_url": "https://open.spotify.com/track/32dpGB3AzAE1DsS0lsazgU",
+    "play_url": "https://open.spotify.com/track/4FxKMkw8LegCEXoM5Y3Bdb",
     "playing": false,
-    "song_url": "https://open.spotify.com/track/32dpGB3AzAE1DsS0lsazgU",
-    "title": "No Busco Mas",
-    "user": "Cosmin Calin",
-    "user_url": "https://open.spotify.com/user/gwiw7i4a2ha0a8dbldyn94vwl",
-    "when": "2026-11-27T23:10+00:00"
+    "song_url": "https://open.spotify.com/track/4FxKMkw8LegCEXoM5Y3Bdb",
+    "title": "Let It Roll",
+    "user": "cosmin.cg22",
+    "user_url": "https://open.spotify.com/user/cosmin.cg22",
+    "when": "2026-11-28T17:57+00:00"
   },
   "spotify_users": {
     "1": {
@@ -545,7 +545,7 @@
     }
   },
   "stats": {
-    "contributions": 1309,
+    "contributions": 1328,
     "stars": 108
   },
   "top_tracks": [
