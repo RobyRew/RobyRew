@@ -143,7 +143,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-11-29T05:21:57Z",
+        "pushed": "2026-11-30T05:25:22Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -177,7 +177,7 @@
       "TopPresenter": {
         "archived": false,
         "description": "Professional Bible & worship presentation app for macOS — SwiftUI + SwiftData",
-        "downloads": 349,
+        "downloads": 350,
         "forks": 0,
         "homepage": "",
         "language": "Swift",
@@ -346,7 +346,7 @@
       "pacetimer": {
         "archived": false,
         "description": "Tide — a Liquid-Glass menu-bar countdown for macOS, with a drag-to-stretch timer, haptics, sleep-prevention, and a native Liquid Glass .icon.",
-        "downloads": 48,
+        "downloads": 50,
         "forks": 0,
         "homepage": "https://robyrew.github.io/pacetimer/",
         "language": "Swift",
@@ -437,7 +437,7 @@
       "split-stream": {
         "archived": false,
         "description": "Split one application's traffic off through your own server",
-        "downloads": 56,
+        "downloads": 57,
         "forks": 0,
         "homepage": "https://robyrew.github.io/split-stream/",
         "language": "Rust",
@@ -455,7 +455,7 @@
         "homepage": "https://robyrew.github.io/spotify-versions-history/",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-11-29T00:45:13Z",
+        "pushed": "2026-12-01T01:10:35Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/spotify-versions-history",
         "version": ""
@@ -519,24 +519,24 @@
     }
   },
   "now": {
-    "account": 1,
-    "artist": "Infinite Love, Sarah Handaric",
+    "account": 2,
+    "artist": "97Kickstvr",
     "artist_url": "",
-    "context": "Sphere",
+    "context": "if i fall Radio",
     "context_kind": "Playlist",
-    "context_url": "https://open.spotify.com/playlist/7v9WZ36OvKAkAjnd12f9nC",
-    "cover": "https://i.scdn.co/image/ab67616d00001e02199f1305769b0c36b1502086",
+    "context_url": "https://open.spotify.com/playlist/37i9dQZF1E8MScOMXbsKbW",
+    "cover": "https://i.scdn.co/image/ab67616d00001e028671123654fdd54d8b25f7e2",
     "device": "",
     "device_type": "",
     "paused": false,
     "platform": "Spotify",
-    "play_url": "https://open.spotify.com/track/5LWqckIdSrxdtSbbKsuvvg",
+    "play_url": "https://open.spotify.com/track/45dCq7qB6tiS8ILVCTJcUx",
     "playing": false,
-    "song_url": "https://open.spotify.com/track/5LWqckIdSrxdtSbbKsuvvg",
-    "title": "Splendoarea Ta - Live",
-    "user": "Cosmin Calin",
-    "user_url": "https://open.spotify.com/user/gwiw7i4a2ha0a8dbldyn94vwl",
-    "when": "2026-11-29T13:56+00:00"
+    "song_url": "https://open.spotify.com/track/45dCq7qB6tiS8ILVCTJcUx",
+    "title": "Close Your Eyes",
+    "user": "cosmin.cg22",
+    "user_url": "https://open.spotify.com/user/cosmin.cg22",
+    "when": "2026-11-30T21:46+00:00"
   },
   "spotify_users": {
     "1": {
@@ -545,7 +545,7 @@
     }
   },
   "stats": {
-    "contributions": 1342,
+    "contributions": 1331,
     "stars": 108
   },
   "top_tracks": [
