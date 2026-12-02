@@ -8,7 +8,7 @@
       "ASRock_Fatality_AB350_Gaming-ITX_Hackintosh_OpenCore": {
         "archived": true,
         "description": "Complete guide on how to install macOS using OpenCore on Motherboard ASRock Fatal1ty AB350 Gaming-ITX, Ryzen 5 3600, and ASUS Radeon RX560 AREZ",
-        "downloads": 204,
+        "downloads": 205,
         "forks": 0,
         "homepage": "",
         "language": "",
@@ -21,7 +21,7 @@
       "ASUS-FX506LHB-Hackintosh_OpenCore": {
         "archived": true,
         "description": "Complete guide on how to install macOS using OpenCore on Asus ASUS TUF F15 FX506LHB and maybe similar FX506 models",
-        "downloads": 460,
+        "downloads": 461,
         "forks": 0,
         "homepage": "",
         "language": "ASL",
@@ -34,7 +34,7 @@
       "ASUS-Z170-MAXIMUS-VIII-HERO_Hackintosh_OpenCore": {
         "archived": true,
         "description": "Complete guide on how to install macOS using OpenCore on Asus MAXIMUS VIII HERO Z170",
-        "downloads": 193,
+        "downloads": 194,
         "forks": 0,
         "homepage": "https://github.com/RobyRew",
         "language": "C",
@@ -86,7 +86,7 @@
       "Lenovo-Ideapad-Flex-5-14IIL05_Hackintosh_OpenCore": {
         "archived": true,
         "description": "Central Point on how to install macOS on Lenovo Ideapad Flex 5 14IIL05 and maybe similar models.",
-        "downloads": 396,
+        "downloads": 397,
         "forks": 2,
         "homepage": "https://github.com/RobyRew",
         "language": "ASL",
@@ -112,7 +112,7 @@
       "MSI_X570_A-Pro_Hackintosh_OpenCore": {
         "archived": true,
         "description": "Complete guide on how to install macOS using OpenCore on Motherboard MSI A-Pro X570, Ryzen 9 3900X, MSI Mech OC RX 5700 XT.",
-        "downloads": 543,
+        "downloads": 544,
         "forks": 6,
         "homepage": "https://github.com/RobyRew",
         "language": "",
@@ -143,7 +143,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-11-30T05:25:22Z",
+        "pushed": "2026-12-01T05:30:05Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -455,7 +455,7 @@
         "homepage": "https://robyrew.github.io/spotify-versions-history/",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-01T01:10:35Z",
+        "pushed": "2026-12-01T12:55:03Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/spotify-versions-history",
         "version": ""
@@ -520,23 +520,23 @@
   },
   "now": {
     "account": 2,
-    "artist": "97Kickstvr",
-    "artist_url": "",
+    "artist": "supwel",
+    "artist_url": "https://open.spotify.com/artist/3QEjJCefGJTVNDg3fKswlx",
     "context": "if i fall Radio",
     "context_kind": "Playlist",
     "context_url": "https://open.spotify.com/playlist/37i9dQZF1E8MScOMXbsKbW",
-    "cover": "https://i.scdn.co/image/ab67616d00001e028671123654fdd54d8b25f7e2",
+    "cover": "https://i.scdn.co/image/ab67616d00001e0275e2cebf9343b4ff75a92f30",
     "device": "",
     "device_type": "",
     "paused": false,
     "platform": "Spotify",
-    "play_url": "https://open.spotify.com/track/45dCq7qB6tiS8ILVCTJcUx",
+    "play_url": "https://open.spotify.com/track/6l7HAssCvBBQOaaLjVI1wH",
     "playing": false,
-    "song_url": "https://open.spotify.com/track/45dCq7qB6tiS8ILVCTJcUx",
-    "title": "Close Your Eyes",
+    "song_url": "https://open.spotify.com/track/6l7HAssCvBBQOaaLjVI1wH",
+    "title": "if i fall",
     "user": "cosmin.cg22",
     "user_url": "https://open.spotify.com/user/cosmin.cg22",
-    "when": "2026-11-30T21:46+00:00"
+    "when": "2026-12-01T16:13+00:00"
   },
   "spotify_users": {
     "1": {
