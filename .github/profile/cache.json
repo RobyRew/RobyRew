@@ -143,7 +143,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-01T05:30:05Z",
+        "pushed": "2026-12-02T05:29:04Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -455,7 +455,7 @@
         "homepage": "https://robyrew.github.io/spotify-versions-history/",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-01T12:55:03Z",
+        "pushed": "2026-12-03T04:38:35Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/spotify-versions-history",
         "version": ""
@@ -519,24 +519,24 @@
     }
   },
   "now": {
-    "account": 2,
-    "artist": "supwel",
-    "artist_url": "https://open.spotify.com/artist/3QEjJCefGJTVNDg3fKswlx",
-    "context": "if i fall Radio",
+    "account": 1,
+    "artist": "",
+    "artist_url": "",
+    "context": "Sphere",
     "context_kind": "Playlist",
-    "context_url": "https://open.spotify.com/playlist/37i9dQZF1E8MScOMXbsKbW",
-    "cover": "https://i.scdn.co/image/ab67616d00001e0275e2cebf9343b4ff75a92f30",
+    "context_url": "https://open.spotify.com/playlist/7v9WZ36OvKAkAjnd12f9nC",
+    "cover": "https://i.scdn.co/image/ab67616800001e070dd7b5c5a7c37a62d0ef70be",
     "device": "",
     "device_type": "",
     "paused": false,
     "platform": "Spotify",
-    "play_url": "https://open.spotify.com/track/6l7HAssCvBBQOaaLjVI1wH",
+    "play_url": "https://open.spotify.com/ad/435c4cf8557f4f739e7b225a31c589cc",
     "playing": false,
-    "song_url": "https://open.spotify.com/track/6l7HAssCvBBQOaaLjVI1wH",
-    "title": "if i fall",
-    "user": "cosmin.cg22",
-    "user_url": "https://open.spotify.com/user/cosmin.cg22",
-    "when": "2026-12-01T16:13+00:00"
+    "song_url": "https://open.spotify.com/ad/435c4cf8557f4f739e7b225a31c589cc",
+    "title": "NEDGIA",
+    "user": "Cosmin Calin",
+    "user_url": "https://open.spotify.com/user/gwiw7i4a2ha0a8dbldyn94vwl",
+    "when": "2026-12-02T12:46+00:00"
   },
   "spotify_users": {
     "1": {
@@ -545,7 +545,7 @@
     }
   },
   "stats": {
-    "contributions": 1331,
+    "contributions": 1330,
     "stars": 108
   },
   "top_tracks": [
