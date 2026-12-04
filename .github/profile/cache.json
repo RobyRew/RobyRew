@@ -143,7 +143,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-02T05:29:04Z",
+        "pushed": "2026-12-03T05:29:59Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -455,7 +455,7 @@
         "homepage": "https://robyrew.github.io/spotify-versions-history/",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-03T04:38:35Z",
+        "pushed": "2026-12-04T04:38:25Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/spotify-versions-history",
         "version": ""
@@ -519,24 +519,24 @@
     }
   },
   "now": {
-    "account": 1,
-    "artist": "",
+    "account": 2,
+    "artist": "Enesence, VIKA",
     "artist_url": "",
-    "context": "Sphere",
+    "context": "if i fall Radio",
     "context_kind": "Playlist",
-    "context_url": "https://open.spotify.com/playlist/7v9WZ36OvKAkAjnd12f9nC",
-    "cover": "https://i.scdn.co/image/ab67616800001e070dd7b5c5a7c37a62d0ef70be",
+    "context_url": "https://open.spotify.com/playlist/37i9dQZF1E8MScOMXbsKbW",
+    "cover": "https://i.scdn.co/image/ab67616d00001e029caa3170b0b3110f553c2607",
     "device": "",
     "device_type": "",
     "paused": false,
     "platform": "Spotify",
-    "play_url": "https://open.spotify.com/ad/435c4cf8557f4f739e7b225a31c589cc",
+    "play_url": "https://open.spotify.com/track/3oD65bjWR2Um05Esj86DV4",
     "playing": false,
-    "song_url": "https://open.spotify.com/ad/435c4cf8557f4f739e7b225a31c589cc",
-    "title": "NEDGIA",
-    "user": "Cosmin Calin",
-    "user_url": "https://open.spotify.com/user/gwiw7i4a2ha0a8dbldyn94vwl",
-    "when": "2026-12-02T12:46+00:00"
+    "song_url": "https://open.spotify.com/track/3oD65bjWR2Um05Esj86DV4",
+    "title": "Your Name",
+    "user": "cosmin.cg22",
+    "user_url": "https://open.spotify.com/user/cosmin.cg22",
+    "when": "2026-12-04T01:22+00:00"
   },
   "spotify_users": {
     "1": {
