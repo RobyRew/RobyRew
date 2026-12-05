@@ -143,7 +143,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-03T05:29:59Z",
+        "pushed": "2026-12-04T05:23:28Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -164,7 +164,7 @@
       "TitanD3v-and-Hyperixa-Tweaks-Free": {
         "archived": true,
         "description": "Backup for the now taken down TitanD3v and Hyperixa tweaks",
-        "downloads": 12546,
+        "downloads": 12548,
         "forks": 9,
         "homepage": "",
         "language": "Objective-C",
@@ -182,7 +182,7 @@
         "homepage": "",
         "language": "Swift",
         "language_color": "#F05138",
-        "pushed": "2026-11-29T23:24:59Z",
+        "pushed": "2026-12-05T00:23:48Z",
         "stars": 1,
         "url": "https://github.com/RobyRew/TopPresenter",
         "version": "v1.0.0"
@@ -273,7 +273,7 @@
         "homepage": "",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-11-29T19:04:23Z",
+        "pushed": "2026-12-05T00:34:12Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/christian-mission-platform",
         "version": ""
@@ -455,7 +455,7 @@
         "homepage": "https://robyrew.github.io/spotify-versions-history/",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-04T04:38:25Z",
+        "pushed": "2026-12-04T18:25:43Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/spotify-versions-history",
         "version": ""
@@ -520,23 +520,23 @@
   },
   "now": {
     "account": 2,
-    "artist": "Enesence, VIKA",
+    "artist": "PHNK, NVRYN",
     "artist_url": "",
-    "context": "if i fall Radio",
+    "context": "Gym Universe",
     "context_kind": "Playlist",
-    "context_url": "https://open.spotify.com/playlist/37i9dQZF1E8MScOMXbsKbW",
-    "cover": "https://i.scdn.co/image/ab67616d00001e029caa3170b0b3110f553c2607",
+    "context_url": "https://open.spotify.com/playlist/1x9CAj05LwPiEL7TCRreLt",
+    "cover": "https://i.scdn.co/image/ab67616d00001e0289aa1befe24cf1b2a9778fc8",
     "device": "",
     "device_type": "",
     "paused": false,
     "platform": "Spotify",
-    "play_url": "https://open.spotify.com/track/3oD65bjWR2Um05Esj86DV4",
+    "play_url": "https://open.spotify.com/track/7ilKhaDVd9yhTEJJhiE9jB",
     "playing": false,
-    "song_url": "https://open.spotify.com/track/3oD65bjWR2Um05Esj86DV4",
-    "title": "Your Name",
+    "song_url": "https://open.spotify.com/track/7ilKhaDVd9yhTEJJhiE9jB",
+    "title": "Purpose",
     "user": "cosmin.cg22",
     "user_url": "https://open.spotify.com/user/cosmin.cg22",
-    "when": "2026-12-04T01:22+00:00"
+    "when": "2026-12-04T22:36+00:00"
   },
   "spotify_users": {
     "1": {
@@ -545,7 +545,7 @@
     }
   },
   "stats": {
-    "contributions": 1330,
+    "contributions": 1336,
     "stars": 108
   },
   "top_tracks": [
