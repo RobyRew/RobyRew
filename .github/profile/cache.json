@@ -143,7 +143,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-05T05:22:14Z",
+        "pushed": "2026-12-06T05:21:49Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -164,7 +164,7 @@
       "TitanD3v-and-Hyperixa-Tweaks-Free": {
         "archived": true,
         "description": "Backup for the now taken down TitanD3v and Hyperixa tweaks",
-        "downloads": 12548,
+        "downloads": 12570,
         "forks": 9,
         "homepage": "",
         "language": "Objective-C",
@@ -177,7 +177,7 @@
       "TopPresenter": {
         "archived": false,
         "description": "Professional Bible & worship presentation app for macOS — SwiftUI + SwiftData",
-        "downloads": 358,
+        "downloads": 359,
         "forks": 0,
         "homepage": "",
         "language": "Swift",
@@ -273,7 +273,7 @@
         "homepage": "",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-05T13:09:35Z",
+        "pushed": "2026-12-07T05:02:30Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/christian-mission-platform",
         "version": ""
@@ -520,23 +520,23 @@
   },
   "now": {
     "account": 2,
-    "artist": "PHNK, NVRYN",
+    "artist": "97Kickstvr",
     "artist_url": "",
     "context": "Gym Universe",
     "context_kind": "Playlist",
     "context_url": "https://open.spotify.com/playlist/1x9CAj05LwPiEL7TCRreLt",
-    "cover": "https://i.scdn.co/image/ab67616d00001e0289aa1befe24cf1b2a9778fc8",
-    "device": "",
-    "device_type": "",
+    "cover": "https://i.scdn.co/image/ab67616d00001e027473c74db6bbc79c40c61b02",
+    "device": "iPhone",
+    "device_type": "smartphone",
     "paused": false,
     "platform": "Spotify",
-    "play_url": "https://open.spotify.com/track/7ilKhaDVd9yhTEJJhiE9jB",
+    "play_url": "https://open.spotify.com/track/2UmiEemOgVgFPpo1senY8c",
     "playing": false,
-    "song_url": "https://open.spotify.com/track/7ilKhaDVd9yhTEJJhiE9jB",
-    "title": "Purpose",
+    "song_url": "https://open.spotify.com/track/2UmiEemOgVgFPpo1senY8c",
+    "title": "In Your Eyes",
     "user": "cosmin.cg22",
     "user_url": "https://open.spotify.com/user/cosmin.cg22",
-    "when": "2026-12-04T22:36+00:00"
+    "when": "2026-12-07T05:24+00:00"
   },
   "spotify_users": {
     "1": {
@@ -545,7 +545,7 @@
     }
   },
   "stats": {
-    "contributions": 1346,
+    "contributions": 1354,
     "stars": 108
   },
   "top_tracks": [
