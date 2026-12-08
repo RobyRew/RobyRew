@@ -143,7 +143,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-06T05:21:49Z",
+        "pushed": "2026-12-07T05:25:01Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -164,7 +164,7 @@
       "TitanD3v-and-Hyperixa-Tweaks-Free": {
         "archived": true,
         "description": "Backup for the now taken down TitanD3v and Hyperixa tweaks",
-        "downloads": 12570,
+        "downloads": 12573,
         "forks": 9,
         "homepage": "",
         "language": "Objective-C",
@@ -273,7 +273,7 @@
         "homepage": "",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-07T05:02:30Z",
+        "pushed": "2026-12-07T16:59:47Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/christian-mission-platform",
         "version": ""
@@ -455,7 +455,7 @@
         "homepage": "https://robyrew.github.io/spotify-versions-history/",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-04T18:25:43Z",
+        "pushed": "2026-12-07T18:26:05Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/spotify-versions-history",
         "version": ""
@@ -520,23 +520,23 @@
   },
   "now": {
     "account": 2,
-    "artist": "97Kickstvr",
+    "artist": "DVRKLXGHT",
     "artist_url": "",
     "context": "Gym Universe",
     "context_kind": "Playlist",
     "context_url": "https://open.spotify.com/playlist/1x9CAj05LwPiEL7TCRreLt",
-    "cover": "https://i.scdn.co/image/ab67616d00001e027473c74db6bbc79c40c61b02",
-    "device": "iPhone",
-    "device_type": "smartphone",
+    "cover": "https://i.scdn.co/image/ab67616d00001e02e42fcf54cc32b34ce6d44714",
+    "device": "",
+    "device_type": "",
     "paused": false,
     "platform": "Spotify",
-    "play_url": "https://open.spotify.com/track/2UmiEemOgVgFPpo1senY8c",
+    "play_url": "https://open.spotify.com/track/4gpoytr7n2xDkvQLeArrlQ",
     "playing": false,
-    "song_url": "https://open.spotify.com/track/2UmiEemOgVgFPpo1senY8c",
-    "title": "In Your Eyes",
+    "song_url": "https://open.spotify.com/track/4gpoytr7n2xDkvQLeArrlQ",
+    "title": "STEREO LOVE 2 - Slowed",
     "user": "cosmin.cg22",
     "user_url": "https://open.spotify.com/user/cosmin.cg22",
-    "when": "2026-12-07T05:24+00:00"
+    "when": "2026-12-07T06:30+00:00"
   },
   "spotify_users": {
     "1": {
@@ -545,7 +545,7 @@
     }
   },
   "stats": {
-    "contributions": 1354,
+    "contributions": 1358,
     "stars": 108
   },
   "top_tracks": [
