@@ -18,8 +18,8 @@ from pathlib import Path
 import canvas
 import layout
 from canvas import CACHE, FACES, HUE_ORDER, ICONS, PLATFORMS, ROOT, THEMES, compact, esc, render_pair
-from data import (PLAY_SEARCH, github_data, lastfm_music_url, lastfm_top, lastfm_users, now_data, now_key, now_service,
-                  play_url, spotify_accounts, stats_data)
+from data import (LANGUAGE_COLORS, PLAY_SEARCH, github_data, lastfm_music_url, lastfm_top, lastfm_users, now_data,
+                  now_key, now_service, play_url, spotify_accounts, stats_data)
 from layout import Row, draw, hero_rows, page, render, render_phone
 
 HERE = Path(__file__).resolve().parent
@@ -67,19 +67,41 @@ def version():
 # ── data for the page ────────────────────────────────────────────────────────
 
 
+def domain(url):
+    """A web address the way a person would type it: no scheme, no trailing slash."""
+    return re.sub(r"^https?://(www\.)?", "", url or "").rstrip("/")
+
+
 def project(entry, repo, hue):
-    """A repository from profile.toml, with what GitHub knows about it."""
+    """A repository from profile.toml, with what GitHub knows about it. `facts` picks what the card prints of it:
+    any of language (with its colour dot), version, downloads and live (`live`, else the repo's homepage)."""
+    language = repo.get("language") or ""
     icon = entry.get("icon") or "code"
     image = icon if icon.lower().endswith((".png", ".svg")) else None
+    facts = entry.get("facts", [])
+    meta = [language] if "language" in facts and language else []
+    if "version" in facts and repo.get("version"):
+        meta.append(repo["version"])
+    if "downloads" in facts and repo.get("downloads"):
+        meta.append(f'{compact(repo["downloads"])} downloads')
+    live = entry["live"] if "live" in entry else repo.get("homepage")
+    if "live" in facts and live:
+        meta.append(domain(live))
+    dot = repo.get("language_color") or LANGUAGE_COLORS.get(language) or "#9CA3AF"
     return {
         "name": entry["repo"],
         "title": entry.get("title") or entry["repo"],
+        "kind": entry.get("kind", ""),
         "tag": entry.get("tag", ""),
         "note": entry.get("note") or repo.get("description") or "",
         "image": image,
         "glyph": None if image else icon,
         "hue": entry.get("hue") or hue,
+        "texture": entry.get("texture"),
+        "mock": entry.get("mock"),
         "url": repo["url"],
+        "meta": meta,
+        "language_color": dot if "language" in facts and language else None,
         "pushed": repo.get("pushed", ""),
     }
 
@@ -110,9 +132,8 @@ def archive_items(p, repos, login):
             continue
         stars = sum(repo.get("stars", 0) for repo in group)
         downloads = sum(repo.get("downloads", 0) for repo in group)
-        forks = sum(repo.get("forks", 0) for repo in group)
-        meta = [f'{len(group)} {entry.get("unit", "repos")}'] if len(group) > 1 else []
-        meta += [f"{compact(n)} {label}" for n, label in ((stars, "stars"), (downloads, "downloads"), (forks, "forks")) if n]
+        # Downloads first, as on the numbers at the top.
+        meta = [f"{compact(n)} {label}" for n, label in ((downloads, "downloads"), (stars, "stars")) if n]
         items.append({
             "title": entry["title"], "subtitle": entry.get("subtitle", ""), "note": entry.get("note", ""),
             "glyph": entry.get("icon") or "archive", "hue": entry.get("hue"), "url": url, "tip": entry.get("tip"),

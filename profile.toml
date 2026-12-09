@@ -14,62 +14,155 @@
 github = "RobyRew"
 name = "RobyRew"
 person = "Cosmin Calin"
-role = "SysOps"
-# Optional, under my name: `statement` (a few lines), `aside` (one line in the accent colour) and `facts` (small
-# print, on computers).
+role = "System Administrator"
+statement = "I build native Apple apps, local-first browser tools and the self-hosted platform they run on."
+aside = "And I take apps apart to see how they work."
+# The small print under the text, on computers.
+facts = ["EN · ES · CA · RO"]
 # Where my own tile links to.
 website = "https://cosmincalin.es"
 # The line over my name. Empty shows my latest push among the projects on this page; latest_push = false shows none.
 now = ""
-latest_push = false
 # Printed around the label of the spinning record.
 record = "RobyRew · Side A · 33 RPM · apps, tools & tinkering · "
 
-# Two to a row: the icon, the name and `note` (one short line; it overrides the repo description).
+# The first project gets the big card, the rest go two to a row.
+# `kind` sits under the name; `note` overrides the repo description. `facts` picks what GitHub knows to print at the
+# bottom of the card: any of "language", "version", "downloads" and "live" (the repo's homepage, or `live`); none
+# when it's left out. `mock = "presenter"` draws the app beside the big card; `texture = "disasm"` puts an arm64
+# listing behind a card. `kicker` (over the title) and `side` / `side_url` (on its right) are optional.
 [work]
 kicker = ""
-title = "Projects"
+title = "Selected work"
 
 [[work.projects]]
 repo = "TopPresenter"
-note = "Bible & worship slides for macOS"
+kind = "macOS app · SwiftUI + SwiftData"
+note = "Bible and worship presentation: scripture, songs, images and video. 70 free translations, no subscription, no cloud account."
 icon = "TopPresenter.png"
 hue = "violet"
+mock = "presenter"
+facts = ["downloads"]
 
 [[work.projects]]
 repo = "chat-converter"
 title = "Chat Converter"
-note = "Move chats between apps"
+kind = "Web app · runs in your browser"
+note = "Moves chat history between apps like WhatsApp and Telegram."
 icon = "chat-converter.svg"
 hue = "blue"
 
 [[work.projects]]
 repo = "mapswitch"
 title = "MapSwitch"
-note = "Open any map link in your map app"
+kind = "Web app · privacy-first"
+note = "Like song.link, but for places: open any map link in your app."
 icon = "mapswitch.png"
 hue = "teal"
 
 [[work.projects]]
 repo = "pacetimer"
 title = "PeaceTimer"
-note = "A Liquid Glass menu-bar timer"
+kind = "macOS menu-bar app"
+note = "A Liquid Glass countdown: drag a glowing track to set it."
 icon = "pacetimer.png"
 hue = "sky"
 
 [[work.projects]]
 repo = "striker"
 title = "Striker"
-note = "A live Objective-C console for iOS"
+kind = "iOS · reverse engineering"
+note = "An in-app Objective-C runtime console, driven from your Mac."
 icon = "terminal"
 hue = "rose"
+texture = "disasm"
 
 [[work.projects]]
 repo = "spotify-versions-history"
 title = "Spotify versions"
-note = "Every Spotify desktop installer"
+kind = "Archive · website"
+note = "A searchable catalog of Spotify desktop builds, with hashes."
 icon = "spotify-versions-history.svg"
 hue = "green"
+
+[[work.projects]]
+repo = "Download-AI-Chat-PDF"
+title = "Download AI Chat PDF"
+kind = "Userscript"
+note = "Saves a whole ChatGPT, Gemini, Claude or Grok chat as a PDF."
+icon = "pdf"
+hue = "ember"
+
+# Smaller cards, two to a row, in this order, ending with a tile to every repository. An optional `tag` sits on the
+# right, on computers.
+[more]
+kicker = ""
+title = "More projects"
+
+[[more.projects]]
+repo = "Doorline"
+note = "Classe 300X intercom app, with Apple Home built in"
+icon = "door"
+
+[[more.projects]]
+repo = "chatforge"
+title = "ChatForge"
+note = "End-to-end encrypted chat on MLS (RFC 9420)"
+icon = "chatforge.svg"
+
+[[more.projects]]
+repo = "linkedin-pro-ios"
+title = "LinkedIn Professional"
+note = "A modular Swift tweak for the LinkedIn iOS app"
+icon = "wand"
+
+[[more.projects]]
+repo = "split-stream"
+title = "SplitStream"
+note = "Routes one app's traffic through your own server"
+icon = "split-stream.png"
+
+[[more.projects]]
+repo = "retro-phone-tools"
+title = "Retro Phone Tools"
+note = "Decrypts Nokia DCT4 firmware, in the browser"
+icon = "phone"
+
+[[more.projects]]
+repo = "robyrew-id"
+title = "RobyRew ID"
+note = "One @handle and picture across the RobyRew apps"
+icon = "robyrew-id.svg"
+
+[[more.projects]]
+repo = "ui"
+title = "@robyrew/ui"
+note = "The liquid-glass design system behind my sites"
+icon = "layers"
+
+# Older work people still use. `match` adds up every repository whose name contains it; `repo` is a single one.
+[archive]
+kicker = ""
+title = "Where it started"
+side = "Archived repos"
+side_url = "https://github.com/RobyRew?tab=repositories&type=archived"
+
+[[archive.items]]
+title = "Hackintosh guides"
+subtitle = "OpenCore EFIs and guides"
+note = "For PCs and laptops from MSI, Lenovo, ASUS, ASRock and Acer."
+match = "Hackintosh"
+icon = "laptop"
+hue = "blue"
+tip = "My Hackintosh guides"
+
+[[archive.items]]
+title = "TitanD3v tweak archive"
+subtitle = "iOS tweaks, preserved"
+note = "TitanD3v and Hyperixa tweaks, kept alive after the takedown."
+repo = "TitanD3v-and-Hyperixa-Tweaks-Free"
+icon = "archive"
+hue = "violet"
 
 # Music. Setup steps are in .github/profile/SETUP.md.
 # Priority: the Spotify accounts first (up to 9, read through SpotAPI, no Premium or developer app needed), then the
@@ -128,6 +221,6 @@ icon = "user"
 
 [[contact]]
 label = "Telegram"
-value = "@RobyRew"
+value = "t.me/RobyRew"
 url = "https://t.me/RobyRew"
 icon = "send"

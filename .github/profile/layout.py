@@ -27,7 +27,7 @@ import urllib.parse
 from datetime import datetime, timezone
 
 from canvas import (FACES, HUES, PLATFORMS, STAR, SVG, blobs_for, compact, icon_markup, image_data, needle_point, num,
-                    paint, record, render_pair, tonearm)
+                    paint, record, render_pair, tonearm, window_mock)
 
 
 WIDTH = {"d": 840, "m": 420}  # desktop and phone canvases
@@ -631,8 +631,12 @@ def identity(c, me, pulse):
     while size > 20 and FACES["display"].width(me["name"], size, -size * 0.03) > room:
         size -= 1
     rs = c.pick(15, 11) if bare else c.pick(13.5, 10.5)
-    role = " · ".join(part for part in (me.get("person"), me.get("role")) if part)
-    roles = FACES["semi"].wrap(role, rs, room, c.pick(1, 2)) if role else []
+    parts = [part for part in (me.get("person"), me.get("role")) if part]
+    role = " · ".join(parts)
+    if c.m and FACES["semi"].width(role, rs) > room and all(FACES["semi"].width(part, rs) <= room for part in parts):
+        roles = parts  # my name and the role each on a line, rather than a break in the middle of the role
+    else:
+        roles = FACES["semi"].wrap(role, rs, room, c.pick(1, 2)) if role else []
     # Baselines laid out from 0, then the block is centred. Each gap runs from a baseline to the next cap height.
     y = kick * 0.72 if status else 0
     status_y = y
@@ -815,48 +819,142 @@ def header_row(name, kicker_text, title, side, side_href, anchor):
 # ── projects ─────────────────────────────────────────────────────────────────
 
 
-# A project tile on phones: its padding, and the size and line height of the note under the icon.
-TILE_M = {"pad": 12, "note": 10.5, "lead": 13.5}
+# A real arm64 prologue and epilogue, as Ghidra would list it: address, bytes, instruction.
+DISASM = (
+    "100003f40  fd 7b bf a9  stp   x29, x30, [sp, #-0x10]!",
+    "100003f44  fd 03 00 91  mov   x29, sp",
+    "100003f48  00 00 00 90  adrp  x0, 0x100003000",
+    "100003f4c  00 e0 3e 91  add   x0, x0, #0xfb8",
+    "100003f50  05 00 00 94  bl    _puts",
+    "100003f54  00 00 80 52  mov   w0, #0x0",
+    "100003f58  fd 7b c1 a8  ldp   x29, x30, [sp], #0x10",
+    "100003f5c  c0 03 5f d6  ret",
+)
 
 
-def project_tile(c, pr):
-    """A project: its icon, its name and one line about it (under the icon on phones, two lines at most)."""
+def disasm(svg, x, y, w, h, size):
+    step = size * 1.55
+    for i in range(int(h // step)):
+        line = DISASM[i % len(DISASM)]
+        svg.text(x, y + i * step, fit(line, "mono", size, w), "mono", size, (svg.t["ink"], 0.06))
+
+
+def card_plan(pr, big, v, w):
+    """Where everything on a project card w wide goes (x from the card's left edge, y from its top), and the height
+    it needs. project_card() draws from it and project_rows() sizes the rows with it, so the two always agree."""
+    def pick(desktop, phone):
+        return desktop if v == "d" else phone
+
+    pad = pick(24, 14) if big else pick(18, 12)
+    icon = pick(64, 46) if big else pick(44, 32)
+    plan = {"pad": pad, "icon": icon}
+    right = w - pad
+    beside = big and v == "d"  # the big card keeps its text in a column beside the icon on computers
+    if beside and pr.get("mock"):
+        mw = min(236, w * 0.3)
+        plan["mock"] = (right - mw, mw)
+        right -= mw + 28
+    if not big:
+        plan["arrow"] = (right - pick(24, 20), pick(24, 20))
+    tx = pad + icon + pick(18, 12)
+    room = right - tx - (0 if big else pick(32, 26))
+    gap = pick(9, 6)
+    ts, title = shrink(pr["title"], "display", pick(26, 19) if big else pick(17, 14), room, 0.72, -0.5)
+    ks, kind = (pick(13, 10.5) if big else pick(11.5, 9.5)), ""
+    if pr.get("kind"):
+        ks, kind = shrink(pr["kind"], "semi", ks, right - tx, 0.85)  # under the arrow, so the full width
+    block = ts * 0.72 + (gap + ks * 0.72 if kind else 0)
+    ty = pad + (icon - block) / 2 + ts * 0.72
+    ky = ty + gap + ks * 0.72
+    plan.update(tx=tx, title=(ty, ts, title), kind=(ky, ks, kind))
+    px = tx if beside else pad
+    width = right - px
+    fs = pick(13.5, 12) if big else pick(12.5, 11)
+    lh = pick(19.5, 16) if big else pick(18, 14.5)
+    y = (ky + pick(26, 20)) if beside else (pad + icon + pick(28, 22))
+    lines = FACES["text"].wrap(pr["note"], fs, width, pick(3, 4) if big else pick(2, 5))
+    plan["note"] = (px, fs, [(y + i * lh, line) for i, line in enumerate(lines)])
+    last = y + (len(lines) - 1) * lh if lines else pad + icon
+    if pr.get("meta"):
+        # The facts line sits `margin` above the bottom edge, a line's gap under the note.
+        margin = pick(22, 13) if big else pick(17, 12)
+        plan["meta"] = (px, width, pick(8.5, 7.5) if big else pick(8, 7), margin)
+        height = last + pick(26, 18) + margin
+    else:
+        height = last + fs * 0.22 + pad
+    if "mock" in plan:
+        height = max(height, 150)  # room for the drawn window
+    plan["height"] = math.ceil(height)
+    return plan
+
+
+def project_card(c, pr, big):
+    """A project: its icon with the name and what it is beside it, a line or two about it, and the facts it asks
+    for at the bottom. The big card keeps its text in a column beside the icon and can carry a picture of the app."""
     svg, t = c.svg, c.t
-    pad = c.pick(16, TILE_M["pad"])
-    icon = c.pick(44, 30)
-    x0 = c.x + pad
-    project_icon(c, pr, x0, pad if c.m else (c.h - icon) / 2, icon)
-    tx = x0 + icon + c.pick(14, 9)
-    right = c.x + c.w - pad
-    if c.m:
-        ts, title = shrink(pr["title"], "display", 13.5, right - tx, 0.8, -0.3)
-        svg.text(tx - 0.5, pad + icon / 2 + ts * 0.36, title, "display", ts, t["ink"], tracking=-0.3)
-        y = pad + icon + 17
-        for line in FACES["text"].wrap(pr["note"], TILE_M["note"], c.w - 2 * pad, 2):
-            svg.text(x0, y, line, "text", TILE_M["note"], t["dim"])
-            y += TILE_M["lead"]
-        return
-    ts, title = shrink(pr["title"], "display", 16.5, right - tx, 0.8, -0.4)
-    ty, ny = centered_block(c.h, ts, 9, 12.5)
-    svg.text(tx - 1, ty, title, "display", ts, t["ink"], tracking=-0.4)
-    svg.text(tx, ny, fit(pr["note"], "text", 12.5, right - tx), "text", 12.5, t["dim"])
+    plan = card_plan(pr, big, c.v, c.w)
+    pad, icon = plan["pad"], plan["icon"]
+    if pr.get("texture") == "disasm":
+        # An arm64 listing in the top right, beside the name, fading out towards the text.
+        x, top = c.x + c.w * 0.42, c.pick(22, 16)
+        fade, mask = svg.uid("fade"), svg.uid("mask")
+        svg.defs.append(
+            f'<linearGradient id="{fade}"><stop offset="0" stop-color="#fff" stop-opacity="0"/>'
+            f'<stop offset=".6" stop-color="#fff" stop-opacity="1"/></linearGradient>'
+            f'<mask id="{mask}" maskUnits="userSpaceOnUse" x="{num(x)}" y="0" width="{num(c.w * 0.58)}" height="{num(c.h)}">'
+            f'<rect x="{num(x)}" y="0" width="{num(c.w * 0.58 - 2)}" height="{num(c.h)}" fill="url(#{fade})"/></mask>'
+        )
+        svg.add(f'<g mask="url(#{mask})">')
+        disasm(svg, x, top, c.w * 0.58 - 10, pad + icon + 4 - top, c.pick(7.5, 6.5))
+        svg.add("</g>")
+    project_icon(c, pr, c.x + pad, pad, icon)
+    if "mock" in plan:
+        mx, mw = plan["mock"]
+        window_mock(svg, c.x + mx, 20, mw, c.h - 40, pr["hue"])
+    if "arrow" in plan:
+        ax, size = plan["arrow"]
+        arrow_button(c, c.x + ax, pad, size)
+    tx = c.x + plan["tx"]
+    ty, ts, title = plan["title"]
+    svg.text(tx - 1, ty, title, "display", ts, t["ink"], tracking=-0.5)
+    ky, ks, kind = plan["kind"]
+    if kind:
+        svg.text(tx, ky, kind, "semi", ks, t["dim"])
+    px, fs, lines = plan["note"]
+    for y, line in lines:
+        svg.text(c.x + px, y, line, "text", fs, t["dim"])
+    if "meta" in plan:
+        mx, room, size, margin = plan["meta"]
+        meta_line(c, c.x + mx, c.h - margin, room, pr["meta"], pr.get("language_color"), size)
 
 
-def project_cell(card, pr):
-    return Cell(card, 1, pr["url"], f'Open {pr["title"]} on GitHub', f'{pr["title"]}: {pr["note"]}',
-                lambda c, pr=pr: project_tile(c, pr), key=pr["name"].lower()[:40])
+def project_cell(card, pr, big):
+    alt = f'{pr["title"]}: ' + " ".join(f"{part.rstrip('.')}." for part in (pr.get("kind"), pr["note"]) if part)
+    return Cell(card, 1, pr["url"], f'Open {pr["title"]} on GitHub', alt,
+                lambda c, pr=pr: project_card(c, pr, big), key=pr["name"].lower()[:40])
 
 
 def project_rows(projects):
-    """Two to a row, all the same size. On phones the tiles are as tall as the longest note needs."""
-    room = WIDTH["m"] / 2 - INSET - GAP["m"] / 2 - 2 * TILE_M["pad"]
-    lines = max([1] + [len(FACES["text"].wrap(pr["note"], TILE_M["note"], room, 2)) for pr in projects])
-    phone = 74 + TILE_M["lead"] * (lines - 1)
-    rows = []
-    for n, i in enumerate(range(0, len(projects), 2), 1):
-        pair = projects[i:i + 2]
-        cells = [project_cell(Card(pr["hue"], blobs=blobs_for(i + k)), pr) for k, pr in enumerate(pair)]
-        rows.append(Row(f"work-{n}", 76, phone, cells, space=i + 2 >= len(projects)))
+    """The first project on a card of its own, the rest two to a row (a last one on its own gets a big card too).
+    Every pair shares one height, the tallest card's, so the grid stays even."""
+    if not projects:
+        return []
+    full = {v: WIDTH[v] - 2 * INSET for v in WIDTH}
+    half = {v: WIDTH[v] / 2 - INSET - GAP[v] / 2 for v in WIDTH}
+
+    def tallest(group, big):
+        return [max(card_plan(pr, big, v, (full if big else half)[v])["height"] for pr in group) for v in ("d", "m")]
+
+    first, rest = projects[0], projects[1:]
+    paired = rest[:len(rest) - len(rest) % 2]
+    small = tallest(paired, False) if paired else None
+    rows = [Row("work-1", *tallest([first], True), [project_cell(Card(first["hue"], blobs=blobs_for(0)), first, True)],
+                space=not rest)]
+    for n, i in enumerate(range(0, len(rest), 2), 2):
+        pair = rest[i:i + 2]
+        big = len(pair) == 1
+        cells = [project_cell(Card(pr["hue"], blobs=blobs_for(n + k)), pr, big) for k, pr in enumerate(pair)]
+        rows.append(Row(f"work-{n}", *(tallest(pair, True) if big else small), cells, space=i + 2 >= len(rest)))
     return rows
 
 
@@ -913,11 +1011,32 @@ def more_rows(projects, profile, total):
     return rows
 
 
+# An archive card's text: the note's size, line height and most lines, where its first line sits under the icon,
+# and the facts line's size, most lines, gap under the note and distance from the bottom edge.
+ARCHIVE = {
+    "d": {"pad": 18, "icon": 38, "fs": 12, "lh": 17, "lines": 2, "drop": 24, "size": 8, "rows": 1, "gap": 20, "margin": 17},
+    "m": {"pad": 12, "icon": 28, "fs": 10.5, "lh": 14, "lines": 5, "drop": 18, "size": 7, "rows": 2, "gap": 16, "margin": 12},
+}
+
+
+def archive_height(item, v, w):
+    """How tall an archive card w wide has to be for its note and its facts."""
+    a = ARCHIVE[v]
+    room = w - 2 * a["pad"]
+    lines = max(1, len(FACES["text"].wrap(item["note"], a["fs"], room, a["lines"])))
+    last = a["pad"] + a["icon"] + a["drop"] + (lines - 1) * a["lh"]
+    if not item.get("meta"):
+        return math.ceil(last + a["fs"] * 0.22 + a["pad"])
+    fits = FACES["mono"].width(" · ".join(item["meta"]), a["size"], 0.6) <= room
+    rows = 1 if fits else a["rows"]
+    return math.ceil(last + a["gap"] + (rows - 1) * a["size"] * 1.6 + a["margin"])
+
+
 def archive_card(c, item):
     """Older work that people still use: what it was, and what it adds up to."""
     svg, t = c.svg, c.t
-    pad = c.pick(18, 12)
-    icon = c.pick(38, 28)
+    a = ARCHIVE[c.v]
+    pad, icon = a["pad"], a["icon"]
     svg.glass(c.x + pad, pad, icon, icon, icon * 0.28)
     svg.icon(item.get("glyph") or "archive", c.x + pad + icon * 0.24, pad + icon * 0.24, icon * 0.52, t["ink"])
     right = c.x + c.w - pad
@@ -937,25 +1056,27 @@ def archive_card(c, item):
     svg.text(tx - 1, ty, title, "display", ts, t["ink"], tracking=-0.4)
     if subtitle:
         svg.text(tx, ty + gap + ks * 0.72, subtitle, "semi", ks, t["dim"])
-    fs, lh = c.pick(12, 10.5), c.pick(17, 14)
-    y = pad + icon + c.pick(24, 18)
-    for line in FACES["text"].wrap(item["note"], fs, c.w - 2 * pad, c.pick(2, 5)):
-        svg.text(c.x + pad, y, line, "text", fs, t["dim"])
-        y += lh
-    meta_line(c, c.x + pad, c.h - c.pick(17, 12), c.w - 2 * pad, item.get("meta"), None, c.pick(8, 7), c.pick(1, 2))
+    y = pad + icon + a["drop"]
+    for line in FACES["text"].wrap(item["note"], a["fs"], c.w - 2 * pad, a["lines"]):
+        svg.text(c.x + pad, y, line, "text", a["fs"], t["dim"])
+        y += a["lh"]
+    meta_line(c, c.x + pad, c.h - a["margin"], c.w - 2 * pad, item.get("meta"), None, a["size"], a["rows"])
 
 
 def archive_rows(items):
+    """Two to a row, each row as tall as its tallest card needs."""
     rows = []
     for n, i in enumerate(range(0, len(items), 2), 1):
         pair = items[i:i + 2]
+        width = {v: (WIDTH[v] / 2 - INSET - GAP[v] / 2) if len(pair) == 2 else WIDTH[v] - 2 * INSET for v in WIDTH}
+        heights = [max(archive_height(item, v, width[v]) for item in pair) for v in ("d", "m")]
         cells = [
             Cell(Card(item.get("hue") or "graphite", blobs=blobs_for(i + k + 1)), 1, item["url"],
                  item.get("tip") or f'Open {item["title"]}', f'{item["title"]}: {item["note"]}',
                  lambda c, item=item: archive_card(c, item), key=str(i + k + 1))
             for k, item in enumerate(pair)
         ]
-        rows.append(Row(f"archive-{n}", 132, 152, cells, space=True))
+        rows.append(Row(f"archive-{n}", *heights, cells, space=i + 2 >= len(items)))
     return rows
 
 
@@ -1022,13 +1143,16 @@ def rotation_rows(tracks, href):
 
 
 def contact_cell(c, item):
-    """Where to find me: an icon and the address, centred."""
+    """Where to find me: the icon on a glass circle and the address, centred. The whole tile is the link."""
     svg, t = c.svg, c.t
-    icon, gap = c.pick(16, 13), c.pick(9, 6)
-    size, value = shrink(item["value"], "semi", c.pick(13.5, 10.5), c.w - c.pick(32, 16) - icon - gap, 0.8)
-    x = c.x + (c.w - icon - gap - FACES["semi"].width(value, size)) / 2
-    svg.icon(item.get("icon") or "globe", x, (c.h - icon) / 2, icon, t["dim"])
-    svg.text(x + icon + gap, c.h / 2 + size * 0.36, value, "semi", size, t["ink"])
+    disc, gap = c.pick(30, 24), c.pick(10, 7)
+    size, value = shrink(item["value"], "semi", c.pick(13.5, 10.5), c.w - c.pick(32, 16) - disc - gap, 0.8)
+    x = c.x + (c.w - disc - gap - FACES["semi"].width(value, size)) / 2
+    y0 = (c.h - disc) / 2
+    glyph = disc * 0.5
+    svg.glass(x, y0, disc, disc, disc / 2)
+    svg.icon(item.get("icon") or "globe", x + (disc - glyph) / 2, y0 + (disc - glyph) / 2, glyph, t["ink"])
+    svg.text(x + disc + gap, c.h / 2 + size * 0.36, value, "semi", size, t["ink"])
 
 
 def contact_row(items):
@@ -1038,7 +1162,7 @@ def contact_row(items):
              f'{item["label"]}: {item["value"]}', lambda c, item=item: contact_cell(c, item), key=item["label"].lower())
         for item in items
     ]
-    return [Row("contact", 52, 44, cells, space=True)]
+    return [Row("contact", 56, 46, cells, space=True)]
 
 
 def footer(c, name):
@@ -1048,7 +1172,7 @@ def footer(c, name):
     c.svg.text(c.x + 2, y, f"© {datetime.now(timezone.utc).year} {name}".upper(), "mono", size, t["muted"], tracking=1.2)
     right = c.x + c.w - 2
     c.svg.icon("up", right - 9, y - 8, 9, t["muted"], stroke=2.2)
-    c.svg.text(right - 13, y, "TOP", "mono", size, t["muted"], tracking=1.2, anchor="end")
+    c.svg.text(right - 13, y, "TOP" if c.m else "BACK TO TOP", "mono", size, t["muted"], tracking=1.2, anchor="end")
 
 
 def page(p, data, hrefs):
@@ -1067,8 +1191,8 @@ def page(p, data, hrefs):
     if data["projects"]:
         work = p.get("work", {})
         items.append(("anchor", "work"))
-        items.append(header_row("work", work.get("kicker", ""), work.get("title", "Projects"),
-                                f"All {repos} repos" if repos else "All repos", f"{profile}?tab=repositories", "work"))
+        items.append(header_row("work", work.get("kicker", ""), work.get("title", "Selected work"), work.get("side", ""),
+                                work.get("side_url"), "work"))
         items += project_rows(data["projects"])
 
     if data["more"]:

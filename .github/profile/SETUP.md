@@ -43,9 +43,14 @@ redirect through github.com first.
     on phones), and plays the song. The record stays in one image: cut across two, its halves would turn out of step.
   - **The numbers:** release downloads and stars across my own repositories (forks left out), public repositories,
     and contributions in the last year.
-  - **Projects** (`[work]`): two to a row, all the same size: the icon, the name and `note`, one short line.
-  - **More projects** (`[more]`), **Archive** (`[archive]`) and the top tracks (`tracks` above 0 under
-    `[listening]`) show only when `profile.toml` asks for them. Then the contact links and the footer.
+  - **Selected work** (`[work]`): the first project on a big card, with a picture of the app (`mock`), the rest two
+    to a row: icon, name, `kind` and `note`. `facts` prints what GitHub knows (language, version, downloads, live
+    address) at the bottom of a card; none by default. Each pair of cards is as tall as the taller one needs.
+  - **More projects** (`[more]`): smaller cards in the order of `profile.toml`, ending with a tile to every repository.
+  - **Archive** (`[archive]`): older work, added up (`match` sums every repository whose name contains it), with
+    its downloads and stars.
+  - The top tracks of the last four weeks when `tracks` (under `[listening]`) is above 0, then the contact links
+    and the footer. Section titles take an optional `kicker` over them and `side` / `side_url` on their right.
 - Numbers that are zero or missing are left out, and copy that doesn't fit is cut with an ellipsis rather than
   overflowing; the font metrics are read at build time, so `build.py` knows exactly where each line ends.
 - The fonts carry no kerning table: the kerning is worked out at build time and written into each line of text,
