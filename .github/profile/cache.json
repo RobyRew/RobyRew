@@ -143,7 +143,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-09T05:26:42Z",
+        "pushed": "2026-12-10T05:27:23Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -164,7 +164,7 @@
       "TitanD3v-and-Hyperixa-Tweaks-Free": {
         "archived": true,
         "description": "Backup for the now taken down TitanD3v and Hyperixa tweaks",
-        "downloads": 12573,
+        "downloads": 12578,
         "forks": 9,
         "homepage": "",
         "language": "Objective-C",
@@ -273,7 +273,7 @@
         "homepage": "",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-08T23:58:04Z",
+        "pushed": "2026-12-11T03:10:24Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/christian-mission-platform",
         "version": ""
@@ -520,23 +520,23 @@
   },
   "now": {
     "account": 2,
-    "artist": "DVRKLXGHT",
-    "artist_url": "",
+    "artist": "Tokyo Tears",
+    "artist_url": "https://open.spotify.com/artist/4zEUlt3AmxKcL9CtFNIz32",
     "context": "Gym Universe",
     "context_kind": "Playlist",
     "context_url": "https://open.spotify.com/playlist/1x9CAj05LwPiEL7TCRreLt",
-    "cover": "https://i.scdn.co/image/ab67616d00001e02e42fcf54cc32b34ce6d44714",
+    "cover": "https://i.scdn.co/image/ab67616d00001e02aedb58e3fd1047d9eac68682",
     "device": "",
     "device_type": "",
     "paused": false,
     "platform": "Spotify",
-    "play_url": "https://open.spotify.com/track/4gpoytr7n2xDkvQLeArrlQ",
+    "play_url": "https://open.spotify.com/track/7wlK7W2R2QHbfgQ6yqD6RY",
     "playing": false,
-    "song_url": "https://open.spotify.com/track/4gpoytr7n2xDkvQLeArrlQ",
-    "title": "STEREO LOVE 2 - Slowed",
+    "song_url": "https://open.spotify.com/track/7wlK7W2R2QHbfgQ6yqD6RY",
+    "title": "All on you",
     "user": "cosmin.cg22",
     "user_url": "https://open.spotify.com/user/cosmin.cg22",
-    "when": "2026-12-07T06:30+00:00"
+    "when": "2026-12-10T17:53+00:00"
   },
   "spotify_users": {
     "1": {
@@ -545,7 +545,7 @@
     }
   },
   "stats": {
-    "contributions": 1388,
+    "contributions": 1387,
     "stars": 108
   },
   "top_tracks": [
