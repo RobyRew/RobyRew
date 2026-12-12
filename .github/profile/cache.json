@@ -143,7 +143,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-10T05:27:23Z",
+        "pushed": "2026-12-11T05:26:55Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -170,7 +170,7 @@
         "language": "Objective-C",
         "language_color": "#438eff",
         "pushed": "2023-01-15T08:58:24Z",
-        "stars": 39,
+        "stars": 38,
         "url": "https://github.com/RobyRew/TitanD3v-and-Hyperixa-Tweaks-Free",
         "version": "1.0"
       },
@@ -208,7 +208,7 @@
         "homepage": "",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-08T12:16:49Z",
+        "pushed": "2026-12-11T11:29:23Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/astro-logto",
         "version": ""
@@ -273,7 +273,7 @@
         "homepage": "",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-11T03:10:24Z",
+        "pushed": "2026-12-11T15:09:00Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/christian-mission-platform",
         "version": ""
@@ -455,7 +455,7 @@
         "homepage": "https://robyrew.github.io/spotify-versions-history/",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-10T04:40:12Z",
+        "pushed": "2026-12-12T04:37:13Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/spotify-versions-history",
         "version": ""
@@ -520,23 +520,23 @@
   },
   "now": {
     "account": 2,
-    "artist": "Tokyo Tears",
-    "artist_url": "https://open.spotify.com/artist/4zEUlt3AmxKcL9CtFNIz32",
-    "context": "Gym Universe",
-    "context_kind": "Playlist",
-    "context_url": "https://open.spotify.com/playlist/1x9CAj05LwPiEL7TCRreLt",
-    "cover": "https://i.scdn.co/image/ab67616d00001e02aedb58e3fd1047d9eac68682",
+    "artist": "Pamex",
+    "artist_url": "",
+    "context": "",
+    "context_kind": "",
+    "context_url": "https://open.spotify.com/track/7wlK7W2R2QHbfgQ6yqD6RY",
+    "cover": "https://i.scdn.co/image/ab67616d00001e028c7c3bcc15a6d9c0a9853796",
     "device": "",
     "device_type": "",
     "paused": false,
     "platform": "Spotify",
-    "play_url": "https://open.spotify.com/track/7wlK7W2R2QHbfgQ6yqD6RY",
+    "play_url": "https://open.spotify.com/track/2oZY2tvPiHCtoWEc93jBJs",
     "playing": false,
-    "song_url": "https://open.spotify.com/track/7wlK7W2R2QHbfgQ6yqD6RY",
-    "title": "All on you",
+    "song_url": "https://open.spotify.com/track/2oZY2tvPiHCtoWEc93jBJs",
+    "title": "Falling",
     "user": "cosmin.cg22",
     "user_url": "https://open.spotify.com/user/cosmin.cg22",
-    "when": "2026-12-10T17:53+00:00"
+    "when": "2026-12-11T12:13+00:00"
   },
   "spotify_users": {
     "1": {
@@ -545,8 +545,8 @@
     }
   },
   "stats": {
-    "contributions": 1387,
-    "stars": 108
+    "contributions": 1354,
+    "stars": 107
   },
   "top_tracks": [
     {
