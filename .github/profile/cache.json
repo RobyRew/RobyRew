@@ -143,7 +143,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-13T05:25:24Z",
+        "pushed": "2026-12-14T05:28:57Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -164,7 +164,7 @@
       "TitanD3v-and-Hyperixa-Tweaks-Free": {
         "archived": true,
         "description": "Backup for the now taken down TitanD3v and Hyperixa tweaks",
-        "downloads": 12600,
+        "downloads": 12606,
         "forks": 9,
         "homepage": "",
         "language": "Objective-C",
@@ -177,12 +177,12 @@
       "TopPresenter": {
         "archived": false,
         "description": "Professional Bible & worship presentation app for macOS — SwiftUI + SwiftData",
-        "downloads": 359,
+        "downloads": 361,
         "forks": 0,
         "homepage": "",
         "language": "Swift",
         "language_color": "#F05138",
-        "pushed": "2026-12-13T23:56:10Z",
+        "pushed": "2026-12-14T08:42:04Z",
         "stars": 1,
         "url": "https://github.com/RobyRew/TopPresenter",
         "version": "v1.0.0"
@@ -273,7 +273,7 @@
         "homepage": "",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-14T01:59:26Z",
+        "pushed": "2026-12-14T22:00:01Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/christian-mission-platform",
         "version": ""
@@ -455,7 +455,7 @@
         "homepage": "https://robyrew.github.io/spotify-versions-history/",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-13T12:31:45Z",
+        "pushed": "2026-12-14T12:34:28Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/spotify-versions-history",
         "version": ""
@@ -520,23 +520,23 @@
   },
   "now": {
     "account": 2,
-    "artist": "Emotive Grey",
-    "artist_url": "https://open.spotify.com/artist/1taYCQDCr4vwodkfP1sJKJ",
+    "artist": "Sylphera",
+    "artist_url": "",
     "context": "Gym Universe",
     "context_kind": "Playlist",
     "context_url": "https://open.spotify.com/playlist/1x9CAj05LwPiEL7TCRreLt",
-    "cover": "https://i.scdn.co/image/ab67616d00001e027cfe42387428f04df70d3069",
+    "cover": "https://i.scdn.co/image/ab67616d00001e027294497ecb56b43880db39e0",
     "device": "",
     "device_type": "",
     "paused": false,
     "platform": "Spotify",
-    "play_url": "https://open.spotify.com/track/3GS00sSnJYBvd5iR2c36I1",
+    "play_url": "https://open.spotify.com/track/6z5jAjWP6dlq0dQj9MB8nT",
     "playing": false,
-    "song_url": "https://open.spotify.com/track/3GS00sSnJYBvd5iR2c36I1",
-    "title": "Cyborg Serenade",
+    "song_url": "https://open.spotify.com/track/6z5jAjWP6dlq0dQj9MB8nT",
+    "title": "Origin",
     "user": "cosmin.cg22",
     "user_url": "https://open.spotify.com/user/cosmin.cg22",
-    "when": "2026-12-12T21:20+00:00"
+    "when": "2026-12-14T13:39+00:00"
   },
   "spotify_users": {
     "1": {
@@ -545,7 +545,7 @@
     }
   },
   "stats": {
-    "contributions": 1373,
+    "contributions": 1381,
     "stars": 107
   },
   "top_tracks": [
