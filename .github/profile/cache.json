@@ -73,7 +73,7 @@
       "Download-AI-Chat-PDF": {
         "archived": false,
         "description": "Userscript: save or print the ENTIRE ChatGPT / Gemini / Claude / Grok chat as a PDF — loads lazy & virtualized history, keeps the on-page look, makes ⌘P / Ctrl+P print the whole conversation.",
-        "downloads": 14,
+        "downloads": 15,
         "forks": 0,
         "homepage": "",
         "language": "JavaScript",
@@ -143,7 +143,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-14T05:28:57Z",
+        "pushed": "2026-12-15T05:27:49Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -164,7 +164,7 @@
       "TitanD3v-and-Hyperixa-Tweaks-Free": {
         "archived": true,
         "description": "Backup for the now taken down TitanD3v and Hyperixa tweaks",
-        "downloads": 12606,
+        "downloads": 12610,
         "forks": 9,
         "homepage": "",
         "language": "Objective-C",
@@ -273,7 +273,7 @@
         "homepage": "",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-14T22:00:01Z",
+        "pushed": "2026-12-15T11:58:22Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/christian-mission-platform",
         "version": ""
@@ -455,7 +455,7 @@
         "homepage": "https://robyrew.github.io/spotify-versions-history/",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-14T12:34:28Z",
+        "pushed": "2026-12-15T18:30:34Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/spotify-versions-history",
         "version": ""
@@ -545,7 +545,7 @@
     }
   },
   "stats": {
-    "contributions": 1381,
+    "contributions": 1385,
     "stars": 107
   },
   "top_tracks": [
