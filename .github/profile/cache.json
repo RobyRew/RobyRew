@@ -143,7 +143,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-15T05:27:49Z",
+        "pushed": "2026-12-16T05:21:51Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -164,7 +164,7 @@
       "TitanD3v-and-Hyperixa-Tweaks-Free": {
         "archived": true,
         "description": "Backup for the now taken down TitanD3v and Hyperixa tweaks",
-        "downloads": 12610,
+        "downloads": 12614,
         "forks": 9,
         "homepage": "",
         "language": "Objective-C",
@@ -455,7 +455,7 @@
         "homepage": "https://robyrew.github.io/spotify-versions-history/",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-15T18:30:34Z",
+        "pushed": "2026-12-17T00:37:35Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/spotify-versions-history",
         "version": ""
@@ -520,23 +520,23 @@
   },
   "now": {
     "account": 2,
-    "artist": "Sylphera",
+    "artist": "TYLER BREAKS",
     "artist_url": "",
     "context": "Gym Universe",
     "context_kind": "Playlist",
     "context_url": "https://open.spotify.com/playlist/1x9CAj05LwPiEL7TCRreLt",
-    "cover": "https://i.scdn.co/image/ab67616d00001e027294497ecb56b43880db39e0",
+    "cover": "https://i.scdn.co/image/ab67616d00001e0273f95c2f6ff818c06e01288c",
     "device": "",
     "device_type": "",
     "paused": false,
     "platform": "Spotify",
-    "play_url": "https://open.spotify.com/track/6z5jAjWP6dlq0dQj9MB8nT",
+    "play_url": "https://open.spotify.com/track/4Zx0WKpuDVtf79YLHBxOTa",
     "playing": false,
-    "song_url": "https://open.spotify.com/track/6z5jAjWP6dlq0dQj9MB8nT",
-    "title": "Origin",
+    "song_url": "https://open.spotify.com/track/4Zx0WKpuDVtf79YLHBxOTa",
+    "title": "Involuntary Solitude",
     "user": "cosmin.cg22",
     "user_url": "https://open.spotify.com/user/cosmin.cg22",
-    "when": "2026-12-14T13:39+00:00"
+    "when": "2026-12-16T12:06+00:00"
   },
   "spotify_users": {
     "1": {
