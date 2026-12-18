@@ -143,7 +143,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-16T05:21:51Z",
+        "pushed": "2026-12-17T05:22:24Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -164,7 +164,7 @@
       "TitanD3v-and-Hyperixa-Tweaks-Free": {
         "archived": true,
         "description": "Backup for the now taken down TitanD3v and Hyperixa tweaks",
-        "downloads": 12614,
+        "downloads": 12641,
         "forks": 9,
         "homepage": "",
         "language": "Objective-C",
@@ -455,7 +455,7 @@
         "homepage": "https://robyrew.github.io/spotify-versions-history/",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-17T00:37:35Z",
+        "pushed": "2026-12-18T04:31:53Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/spotify-versions-history",
         "version": ""
@@ -520,23 +520,23 @@
   },
   "now": {
     "account": 2,
-    "artist": "TYLER BREAKS",
+    "artist": "MIRAJ, Øtherside.",
     "artist_url": "",
     "context": "Gym Universe",
     "context_kind": "Playlist",
     "context_url": "https://open.spotify.com/playlist/1x9CAj05LwPiEL7TCRreLt",
-    "cover": "https://i.scdn.co/image/ab67616d00001e0273f95c2f6ff818c06e01288c",
+    "cover": "https://i.scdn.co/image/ab67616d00001e0233d869670d6fe553f7842602",
     "device": "",
     "device_type": "",
     "paused": false,
     "platform": "Spotify",
-    "play_url": "https://open.spotify.com/track/4Zx0WKpuDVtf79YLHBxOTa",
+    "play_url": "https://open.spotify.com/track/6Uft9gQuJa7MBlQB3CoVG3",
     "playing": false,
-    "song_url": "https://open.spotify.com/track/4Zx0WKpuDVtf79YLHBxOTa",
-    "title": "Involuntary Solitude",
+    "song_url": "https://open.spotify.com/track/6Uft9gQuJa7MBlQB3CoVG3",
+    "title": "Vestige",
     "user": "cosmin.cg22",
     "user_url": "https://open.spotify.com/user/cosmin.cg22",
-    "when": "2026-12-16T12:06+00:00"
+    "when": "2026-12-17T09:51+00:00"
   },
   "spotify_users": {
     "1": {
