@@ -112,7 +112,7 @@
       "MSI_X570_A-Pro_Hackintosh_OpenCore": {
         "archived": true,
         "description": "Complete guide on how to install macOS using OpenCore on Motherboard MSI A-Pro X570, Ryzen 9 3900X, MSI Mech OC RX 5700 XT.",
-        "downloads": 544,
+        "downloads": 551,
         "forks": 6,
         "homepage": "https://github.com/RobyRew",
         "language": "",
@@ -143,7 +143,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-17T05:22:24Z",
+        "pushed": "2026-12-18T05:21:37Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -164,7 +164,7 @@
       "TitanD3v-and-Hyperixa-Tweaks-Free": {
         "archived": true,
         "description": "Backup for the now taken down TitanD3v and Hyperixa tweaks",
-        "downloads": 12641,
+        "downloads": 12720,
         "forks": 9,
         "homepage": "",
         "language": "Objective-C",
@@ -273,7 +273,7 @@
         "homepage": "",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-15T11:58:22Z",
+        "pushed": "2026-12-19T01:55:26Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/christian-mission-platform",
         "version": ""
@@ -545,7 +545,7 @@
     }
   },
   "stats": {
-    "contributions": 1385,
+    "contributions": 1389,
     "stars": 107
   },
   "top_tracks": [
