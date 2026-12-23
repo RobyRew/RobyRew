@@ -73,7 +73,7 @@
       "Download-AI-Chat-PDF": {
         "archived": false,
         "description": "Userscript: save or print the ENTIRE ChatGPT / Gemini / Claude / Grok chat as a PDF — loads lazy & virtualized history, keeps the on-page look, makes ⌘P / Ctrl+P print the whole conversation.",
-        "downloads": 16,
+        "downloads": 17,
         "forks": 0,
         "homepage": "",
         "language": "JavaScript",
@@ -143,7 +143,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-22T05:23:07Z",
+        "pushed": "2026-12-23T09:41:05Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -273,7 +273,7 @@
         "homepage": "",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-23T03:50:05Z",
+        "pushed": "2026-12-23T06:32:09Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/christian-mission-platform",
         "version": ""
@@ -335,10 +335,10 @@
         "description": "Always-on Spotify Connect observers for the RobyRew profile's record player, served as GET /api/now",
         "downloads": 0,
         "forks": 1,
-        "homepage": "https://now.spotify.robyrew.com",
+        "homepage": "https://now-spotify.robyrew.com",
         "language": "Python",
         "language_color": "#3572A5",
-        "pushed": "2026-11-26T15:33:38Z",
+        "pushed": "2026-12-23T09:26:18Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/now",
         "version": ""
@@ -364,7 +364,7 @@
         "homepage": "",
         "language": "Dockerfile",
         "language_color": "#384d54",
-        "pushed": "2026-11-19T21:20:00Z",
+        "pushed": "2026-12-23T09:23:30Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/platform",
         "version": ""
@@ -528,10 +528,12 @@
     "cover": "https://i.scdn.co/image/ab67616d00001e0233d869670d6fe553f7842602",
     "device": "",
     "device_type": "",
+    "duration_ms": 199435,
     "paused": false,
     "platform": "Spotify",
     "play_url": "https://open.spotify.com/track/6Uft9gQuJa7MBlQB3CoVG3",
     "playing": false,
+    "progress_ms": 145038,
     "song_url": "https://open.spotify.com/track/6Uft9gQuJa7MBlQB3CoVG3",
     "title": "Vestige",
     "user": "cosmin.cg22",
@@ -545,7 +547,7 @@
     }
   },
   "stats": {
-    "contributions": 1395,
+    "contributions": 1402,
     "stars": 107
   },
   "top_tracks": [
