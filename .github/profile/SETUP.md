@@ -176,7 +176,7 @@ The Worker reuses `LASTFM_API_KEY` (`worker.yml` copies it over on each deploy) 
 
 ### The now service (always-on Spotify)
 
-[RobyRew/now](https://github.com/RobyRew/now), at `now.spotify.robyrew.com`, keeps one read-only SpotAPI observer per
+[RobyRew/now](https://github.com/RobyRew/now), at `now-spotify.robyrew.com`, keeps one SpotAPI observer per
 Spotify account connected all the time and answers `GET /api/now` with the record player's fields. Accounts are added
 on its `/admin` page (sign in with RobyRew ID, paste each account's `sp_dc`), and their deck names are set there too.
 
