@@ -21,7 +21,7 @@
       "ASUS-FX506LHB-Hackintosh_OpenCore": {
         "archived": true,
         "description": "Complete guide on how to install macOS using OpenCore on Asus ASUS TUF F15 FX506LHB and maybe similar FX506 models",
-        "downloads": 461,
+        "downloads": 462,
         "forks": 0,
         "homepage": "",
         "language": "ASL",
@@ -73,7 +73,7 @@
       "Download-AI-Chat-PDF": {
         "archived": false,
         "description": "Userscript: save or print the ENTIRE ChatGPT / Gemini / Claude / Grok chat as a PDF — loads lazy & virtualized history, keeps the on-page look, makes ⌘P / Ctrl+P print the whole conversation.",
-        "downloads": 17,
+        "downloads": 21,
         "forks": 0,
         "homepage": "",
         "language": "JavaScript",
@@ -143,7 +143,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-23T09:41:30Z",
+        "pushed": "2026-12-24T05:21:58Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -177,12 +177,12 @@
       "TopPresenter": {
         "archived": false,
         "description": "Professional Bible & worship presentation app for macOS — SwiftUI + SwiftData",
-        "downloads": 364,
+        "downloads": 367,
         "forks": 0,
         "homepage": "",
         "language": "Swift",
         "language_color": "#F05138",
-        "pushed": "2026-12-14T08:42:04Z",
+        "pushed": "2026-12-25T01:55:59Z",
         "stars": 1,
         "url": "https://github.com/RobyRew/TopPresenter",
         "version": "v1.0.0"
@@ -260,7 +260,7 @@
         "homepage": "",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-09T00:04:59Z",
+        "pushed": "2026-12-24T11:08:59Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/chatforge",
         "version": ""
@@ -273,7 +273,7 @@
         "homepage": "",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-24T04:53:07Z",
+        "pushed": "2026-12-24T15:19:06Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/christian-mission-platform",
         "version": ""
@@ -492,9 +492,9 @@
         "downloads": 0,
         "forks": 0,
         "homepage": "",
-        "language": "Astro",
-        "language_color": "#ff5a03",
-        "pushed": "2026-12-05T11:54:32Z",
+        "language": "CSS",
+        "language_color": "#663399",
+        "pushed": "2026-12-24T11:30:16Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/ui",
         "version": ""
@@ -507,7 +507,7 @@
         "homepage": "",
         "language": "CSS",
         "language_color": "#663399",
-        "pushed": "2026-12-05T11:54:58Z",
+        "pushed": "2026-12-24T11:30:20Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/web-config",
         "version": ""
@@ -547,7 +547,7 @@
     }
   },
   "stats": {
-    "contributions": 1419,
+    "contributions": 1452,
     "stars": 107
   },
   "top_tracks": [
