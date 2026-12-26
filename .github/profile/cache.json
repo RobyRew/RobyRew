@@ -73,7 +73,7 @@
       "Download-AI-Chat-PDF": {
         "archived": false,
         "description": "Userscript: save or print the ENTIRE ChatGPT / Gemini / Claude / Grok chat as a PDF — loads lazy & virtualized history, keeps the on-page look, makes ⌘P / Ctrl+P print the whole conversation.",
-        "downloads": 21,
+        "downloads": 22,
         "forks": 0,
         "homepage": "",
         "language": "JavaScript",
@@ -143,7 +143,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-24T05:21:58Z",
+        "pushed": "2026-12-25T05:22:20Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -164,7 +164,7 @@
       "TitanD3v-and-Hyperixa-Tweaks-Free": {
         "archived": true,
         "description": "Backup for the now taken down TitanD3v and Hyperixa tweaks",
-        "downloads": 12723,
+        "downloads": 12724,
         "forks": 9,
         "homepage": "",
         "language": "Objective-C",
@@ -177,12 +177,12 @@
       "TopPresenter": {
         "archived": false,
         "description": "Professional Bible & worship presentation app for macOS — SwiftUI + SwiftData",
-        "downloads": 367,
+        "downloads": 371,
         "forks": 0,
         "homepage": "",
         "language": "Swift",
         "language_color": "#F05138",
-        "pushed": "2026-12-25T01:55:59Z",
+        "pushed": "2026-12-26T03:08:53Z",
         "stars": 1,
         "url": "https://github.com/RobyRew/TopPresenter",
         "version": "v1.0.0"
@@ -273,7 +273,7 @@
         "homepage": "",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-24T15:19:06Z",
+        "pushed": "2026-12-26T02:40:06Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/christian-mission-platform",
         "version": ""
@@ -456,7 +456,7 @@
         "language": "TypeScript",
         "language_color": "#3178c6",
         "pushed": "2026-12-23T09:46:18Z",
-        "stars": 3,
+        "stars": 4,
         "url": "https://github.com/RobyRew/spotify-versions-history",
         "version": ""
       },
@@ -547,8 +547,8 @@
     }
   },
   "stats": {
-    "contributions": 1452,
-    "stars": 107
+    "contributions": 1479,
+    "stars": 108
   },
   "top_tracks": [
     {
