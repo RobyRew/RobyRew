@@ -21,7 +21,7 @@
       "ASUS-FX506LHB-Hackintosh_OpenCore": {
         "archived": true,
         "description": "Complete guide on how to install macOS using OpenCore on Asus ASUS TUF F15 FX506LHB and maybe similar FX506 models",
-        "downloads": 461,
+        "downloads": 462,
         "forks": 0,
         "homepage": "",
         "language": "ASL",
@@ -73,7 +73,7 @@
       "Download-AI-Chat-PDF": {
         "archived": false,
         "description": "Userscript: save or print the ENTIRE ChatGPT / Gemini / Claude / Grok chat as a PDF — loads lazy & virtualized history, keeps the on-page look, makes ⌘P / Ctrl+P print the whole conversation.",
-        "downloads": 17,
+        "downloads": 23,
         "forks": 0,
         "homepage": "",
         "language": "JavaScript",
@@ -143,7 +143,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-23T09:41:05Z",
+        "pushed": "2026-12-26T05:22:08Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -164,7 +164,7 @@
       "TitanD3v-and-Hyperixa-Tweaks-Free": {
         "archived": true,
         "description": "Backup for the now taken down TitanD3v and Hyperixa tweaks",
-        "downloads": 12723,
+        "downloads": 12724,
         "forks": 9,
         "homepage": "",
         "language": "Objective-C",
@@ -177,12 +177,12 @@
       "TopPresenter": {
         "archived": false,
         "description": "Professional Bible & worship presentation app for macOS — SwiftUI + SwiftData",
-        "downloads": 364,
+        "downloads": 373,
         "forks": 0,
         "homepage": "",
         "language": "Swift",
         "language_color": "#F05138",
-        "pushed": "2026-12-14T08:42:04Z",
+        "pushed": "2026-12-26T11:09:37Z",
         "stars": 1,
         "url": "https://github.com/RobyRew/TopPresenter",
         "version": "v1.0.0"
@@ -234,7 +234,7 @@
         "homepage": "https://robyrew.github.io/calendar-event-generator/",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-05T11:53:27Z",
+        "pushed": "2026-12-23T09:46:18Z",
         "stars": 1,
         "url": "https://github.com/RobyRew/calendar-event-generator",
         "version": ""
@@ -260,7 +260,7 @@
         "homepage": "",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-09T00:04:59Z",
+        "pushed": "2026-12-24T11:08:59Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/chatforge",
         "version": ""
@@ -273,7 +273,7 @@
         "homepage": "",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-23T06:32:09Z",
+        "pushed": "2026-12-27T04:34:53Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/christian-mission-platform",
         "version": ""
@@ -338,7 +338,7 @@
         "homepage": "https://now-spotify.robyrew.com",
         "language": "Python",
         "language_color": "#3572A5",
-        "pushed": "2026-12-23T09:26:18Z",
+        "pushed": "2026-12-24T03:47:17Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/now",
         "version": ""
@@ -455,8 +455,8 @@
         "homepage": "https://robyrew.github.io/spotify-versions-history/",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-22T04:31:32Z",
-        "stars": 3,
+        "pushed": "2026-12-23T09:46:18Z",
+        "stars": 4,
         "url": "https://github.com/RobyRew/spotify-versions-history",
         "version": ""
       },
@@ -492,9 +492,9 @@
         "downloads": 0,
         "forks": 0,
         "homepage": "",
-        "language": "Astro",
-        "language_color": "#ff5a03",
-        "pushed": "2026-12-05T11:54:32Z",
+        "language": "CSS",
+        "language_color": "#663399",
+        "pushed": "2026-12-24T11:30:16Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/ui",
         "version": ""
@@ -507,7 +507,7 @@
         "homepage": "",
         "language": "CSS",
         "language_color": "#663399",
-        "pushed": "2026-12-05T11:54:58Z",
+        "pushed": "2026-12-24T11:30:20Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/web-config",
         "version": ""
@@ -519,26 +519,26 @@
     }
   },
   "now": {
-    "account": 2,
-    "artist": "MIRAJ, Øtherside.",
+    "account": 1,
+    "artist": "Betania Worship Dublin",
     "artist_url": "",
-    "context": "Gym Universe",
+    "context": "Sphere",
     "context_kind": "Playlist",
-    "context_url": "https://open.spotify.com/playlist/1x9CAj05LwPiEL7TCRreLt",
-    "cover": "https://i.scdn.co/image/ab67616d00001e0233d869670d6fe553f7842602",
+    "context_url": "https://open.spotify.com/playlist/7v9WZ36OvKAkAjnd12f9nC",
+    "cover": "https://i.scdn.co/image/ab67616d00001e025dfa1524f7d10ea8b986b229",
     "device": "",
     "device_type": "",
-    "duration_ms": 199435,
+    "duration_ms": 386475,
     "paused": false,
     "platform": "Spotify",
-    "play_url": "https://open.spotify.com/track/6Uft9gQuJa7MBlQB3CoVG3",
+    "play_url": "https://open.spotify.com/track/1S9Q4x6b3hCTOttAnns5TA",
     "playing": false,
-    "progress_ms": 145038,
-    "song_url": "https://open.spotify.com/track/6Uft9gQuJa7MBlQB3CoVG3",
-    "title": "Vestige",
-    "user": "cosmin.cg22",
-    "user_url": "https://open.spotify.com/user/cosmin.cg22",
-    "when": "2026-12-17T09:51+00:00"
+    "progress_ms": 376229,
+    "song_url": "https://open.spotify.com/track/1S9Q4x6b3hCTOttAnns5TA",
+    "title": "Mulțumesc",
+    "user": "Cosmin Calin",
+    "user_url": "https://open.spotify.com/user/gwiw7i4a2ha0a8dbldyn94vwl",
+    "when": "2026-12-26T10:59+00:00"
   },
   "spotify_users": {
     "1": {
@@ -547,8 +547,8 @@
     }
   },
   "stats": {
-    "contributions": 1402,
-    "stars": 107
+    "contributions": 1490,
+    "stars": 108
   },
   "top_tracks": [
     {
