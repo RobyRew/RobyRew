@@ -73,7 +73,7 @@
       "Download-AI-Chat-PDF": {
         "archived": false,
         "description": "Userscript: save or print the ENTIRE ChatGPT / Gemini / Claude / Grok chat as a PDF — loads lazy & virtualized history, keeps the on-page look, makes ⌘P / Ctrl+P print the whole conversation.",
-        "downloads": 22,
+        "downloads": 23,
         "forks": 0,
         "homepage": "",
         "language": "JavaScript",
@@ -143,7 +143,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-25T05:22:20Z",
+        "pushed": "2026-12-26T05:22:08Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -177,12 +177,12 @@
       "TopPresenter": {
         "archived": false,
         "description": "Professional Bible & worship presentation app for macOS — SwiftUI + SwiftData",
-        "downloads": 371,
+        "downloads": 373,
         "forks": 0,
         "homepage": "",
         "language": "Swift",
         "language_color": "#F05138",
-        "pushed": "2026-12-26T03:08:53Z",
+        "pushed": "2026-12-26T11:09:37Z",
         "stars": 1,
         "url": "https://github.com/RobyRew/TopPresenter",
         "version": "v1.0.0"
@@ -273,7 +273,7 @@
         "homepage": "",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-26T02:40:06Z",
+        "pushed": "2026-12-27T04:34:53Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/christian-mission-platform",
         "version": ""
@@ -519,26 +519,26 @@
     }
   },
   "now": {
-    "account": 2,
-    "artist": "MIRAJ, Øtherside.",
+    "account": 1,
+    "artist": "Betania Worship Dublin",
     "artist_url": "",
-    "context": "Gym Universe",
+    "context": "Sphere",
     "context_kind": "Playlist",
-    "context_url": "https://open.spotify.com/playlist/1x9CAj05LwPiEL7TCRreLt",
-    "cover": "https://i.scdn.co/image/ab67616d00001e0233d869670d6fe553f7842602",
+    "context_url": "https://open.spotify.com/playlist/7v9WZ36OvKAkAjnd12f9nC",
+    "cover": "https://i.scdn.co/image/ab67616d00001e025dfa1524f7d10ea8b986b229",
     "device": "",
     "device_type": "",
-    "duration_ms": 199435,
+    "duration_ms": 386475,
     "paused": false,
     "platform": "Spotify",
-    "play_url": "https://open.spotify.com/track/6Uft9gQuJa7MBlQB3CoVG3",
+    "play_url": "https://open.spotify.com/track/1S9Q4x6b3hCTOttAnns5TA",
     "playing": false,
-    "progress_ms": 132651,
-    "song_url": "https://open.spotify.com/track/6Uft9gQuJa7MBlQB3CoVG3",
-    "title": "Vestige",
-    "user": "cosmin.cg22",
-    "user_url": "https://open.spotify.com/user/cosmin.cg22",
-    "when": "2026-12-24T02:36+00:00"
+    "progress_ms": 376229,
+    "song_url": "https://open.spotify.com/track/1S9Q4x6b3hCTOttAnns5TA",
+    "title": "Mulțumesc",
+    "user": "Cosmin Calin",
+    "user_url": "https://open.spotify.com/user/gwiw7i4a2ha0a8dbldyn94vwl",
+    "when": "2026-12-26T10:59+00:00"
   },
   "spotify_users": {
     "1": {
@@ -547,7 +547,7 @@
     }
   },
   "stats": {
-    "contributions": 1479,
+    "contributions": 1490,
     "stars": 108
   },
   "top_tracks": [
