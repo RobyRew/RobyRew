@@ -47,7 +47,7 @@
       "Acer-Aspire-A515-54_Hackintosh_OpenCore": {
         "archived": true,
         "description": "Complete guide on how to install macOS using OpenCore on Acer Aspire A515-54 and maybe similar A515-xx models",
-        "downloads": 58,
+        "downloads": 59,
         "forks": 0,
         "homepage": "",
         "language": "ASL",
@@ -130,7 +130,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-27T12:34:09Z",
+        "pushed": "2026-12-28T05:24:13Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
