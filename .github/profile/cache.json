@@ -73,7 +73,7 @@
       "Download-AI-Chat-PDF": {
         "archived": false,
         "description": "Userscript: save or print the ENTIRE ChatGPT / Gemini / Claude / Grok chat as a PDF — loads lazy & virtualized history, keeps the on-page look, makes ⌘P / Ctrl+P print the whole conversation.",
-        "downloads": 25,
+        "downloads": 26,
         "forks": 0,
         "homepage": "",
         "language": "JavaScript",
@@ -130,7 +130,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-29T05:30:29Z",
+        "pushed": "2026-12-30T05:22:23Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -151,7 +151,7 @@
       "TitanD3v-and-Hyperixa-Tweaks-Free": {
         "archived": true,
         "description": "Backup for the now taken down TitanD3v and Hyperixa tweaks",
-        "downloads": 12729,
+        "downloads": 12735,
         "forks": 9,
         "homepage": "",
         "language": "Objective-C",
@@ -481,25 +481,25 @@
   },
   "now": {
     "account": 2,
-    "artist": "NNX LXSY",
+    "artist": "Øtherside.",
     "artist_url": "",
     "context": "Gym Universe",
     "context_kind": "Playlist",
     "context_url": "https://open.spotify.com/playlist/1x9CAj05LwPiEL7TCRreLt",
-    "cover": "https://i.scdn.co/image/ab67616d00001e02c887caef17409c261ab17b82",
+    "cover": "https://i.scdn.co/image/ab67616d00001e0237a25a10787f245f098858a5",
     "device": "",
     "device_type": "",
-    "duration_ms": 179056,
+    "duration_ms": 251769,
     "paused": false,
     "platform": "Spotify",
-    "play_url": "https://open.spotify.com/track/4EeDaBs9IjbUKnXmwbVMs5",
+    "play_url": "https://open.spotify.com/track/4qToeXPbhNrLjhXIAPwtHp",
     "playing": false,
-    "progress_ms": 88342,
-    "song_url": "https://open.spotify.com/track/4EeDaBs9IjbUKnXmwbVMs5",
-    "title": "Atmoshere Drive",
+    "progress_ms": 175350,
+    "song_url": "https://open.spotify.com/track/4qToeXPbhNrLjhXIAPwtHp",
+    "title": "Ride or die",
     "user": "cosmin.cg22",
     "user_url": "https://open.spotify.com/user/cosmin.cg22",
-    "when": "2026-12-29T21:57+00:00"
+    "when": "2026-12-30T20:52+00:00"
   },
   "spotify_users": {
     "1": {
