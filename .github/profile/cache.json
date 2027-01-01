@@ -73,7 +73,7 @@
       "Download-AI-Chat-PDF": {
         "archived": false,
         "description": "Userscript: save or print the ENTIRE ChatGPT / Gemini / Claude / Grok chat as a PDF — loads lazy & virtualized history, keeps the on-page look, makes ⌘P / Ctrl+P print the whole conversation.",
-        "downloads": 26,
+        "downloads": 27,
         "forks": 0,
         "homepage": "",
         "language": "JavaScript",
@@ -130,7 +130,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-30T05:22:23Z",
+        "pushed": "2026-12-31T05:22:17Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
