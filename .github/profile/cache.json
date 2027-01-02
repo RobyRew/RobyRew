@@ -73,7 +73,7 @@
       "Download-AI-Chat-PDF": {
         "archived": false,
         "description": "Userscript: save or print the ENTIRE ChatGPT / Gemini / Claude / Grok chat as a PDF — loads lazy & virtualized history, keeps the on-page look, makes ⌘P / Ctrl+P print the whole conversation.",
-        "downloads": 27,
+        "downloads": 29,
         "forks": 0,
         "homepage": "",
         "language": "JavaScript",
@@ -130,7 +130,7 @@
         "homepage": "",
         "language": "",
         "language_color": "",
-        "pushed": "2026-12-31T05:22:17Z",
+        "pushed": "2027-01-01T05:24:05Z",
         "stars": 3,
         "url": "https://github.com/RobyRew/RobyRew",
         "version": ""
@@ -151,7 +151,7 @@
       "TitanD3v-and-Hyperixa-Tweaks-Free": {
         "archived": true,
         "description": "Backup for the now taken down TitanD3v and Hyperixa tweaks",
-        "downloads": 12735,
+        "downloads": 12738,
         "forks": 9,
         "homepage": "",
         "language": "Objective-C",
@@ -164,7 +164,7 @@
       "TopPresenter": {
         "archived": false,
         "description": "Professional Bible & worship presentation app for macOS — SwiftUI + SwiftData",
-        "downloads": 376,
+        "downloads": 377,
         "forks": 0,
         "homepage": "",
         "language": "Swift",
@@ -247,7 +247,7 @@
         "homepage": "",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "pushed": "2026-12-27T08:19:17Z",
+        "pushed": "2027-01-02T02:30:14Z",
         "stars": 0,
         "url": "https://github.com/RobyRew/christian-mission-platform",
         "version": ""
@@ -508,7 +508,7 @@
     }
   },
   "stats": {
-    "contributions": 1403,
+    "contributions": 1408,
     "stars": 107
   },
   "top_tracks": [
